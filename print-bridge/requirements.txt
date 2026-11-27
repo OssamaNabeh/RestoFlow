@@ -1,0 +1,2 @@
+# RestoFlow Print Bridge runs with ZERO required external dependencies on Python 3.11+!
+# Optional: install `pytest` if you prefer running tests via pytest instead of stdlib `unittest`.

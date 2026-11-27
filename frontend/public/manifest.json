@@ -1,0 +1,35 @@
+{
+  "name": "RestoFlow — نظام تشغيل المطاعم والطلب المباشر",
+  "short_name": "RestoFlow",
+  "description": "نظام التشغيل السحابي متعدد المستأجرين لإدارة المطاعم والطلب المباشر في مصر والشرق الأوسط",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar-EG",
+  "background_color": "#020617",
+  "theme_color": "#059669",
+  "orientation": "any",
+  "categories": ["business", "food", "productivity"],
+  "shortcuts": [
+    {
+      "name": "شاشة الكاشير السريع POS",
+      "short_name": "POS",
+      "url": "/pos"
+    },
+    {
+      "name": "شاشة المطبخ KDS",
+      "short_name": "KDS",
+      "url": "/kds"
+    },
+    {
+      "name": "تطبيق الطيارين",
+      "short_name": "Driver",
+      "url": "/driver"
+    },
+    {
+      "name": "لوحة الإدارة",
+      "short_name": "Admin",
+      "url": "/admin"
+    }
+  ]
+}
